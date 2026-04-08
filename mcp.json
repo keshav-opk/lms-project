@@ -1,0 +1,18 @@
+{
+  "servers": {
+    "mcp-mysql": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "@sajithrw/mcp-mysql@1.0.0"
+      ],
+      "env": {
+        "MYSQL_HOST": "localhost",
+        "MYSQL_PORT": "3306",
+        "MYSQL_USER": "root",
+        "MYSQL_PASSWORD": "root",
+        "MYSQL_DATABASE": "lms_db"
+      }
+    }
+  }
+}
